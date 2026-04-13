@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-local-db-viewer"
+version = "0.1.0"
+description = "A lightweight, offline-first desktop tool for visualizing and querying local databases without installing heavyweight clients."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "tkinter", "sqlalchemy", "psycopg2", "sqlite3"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-local-db-viewer"
